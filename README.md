@@ -28,6 +28,8 @@ source ~/.zshrc
 
 ```bash
 clicker
+clicker --interval 0.5
+clicker -i 0.05
 ```
 
 Press **Ctrl+C** to stop. Move mouse to top-left corner as emergency stop.
