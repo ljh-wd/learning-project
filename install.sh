@@ -9,7 +9,7 @@ if [ -d "$HOME/Projects/clicker" ]; then
     git pull
 else
     mkdir -p "$HOME/Projects"
-    git clone https://github.com/ljhastr/clicker.git "$HOME/Projects/clicker"
+    git clone https://github.com/ljh-wd/learning-project.git "$HOME/Projects/clicker"
     cd "$HOME/Projects/clicker"
 fi
 
