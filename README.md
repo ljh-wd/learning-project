@@ -5,7 +5,9 @@ Auto-clicker that clicks until you press Ctrl+C.
 ## Quick Install
 
 ```bash
+
 curl -fsSL https://raw.githubusercontent.com/ljh-wd/learning-project/main/install.sh | bash
+
 ```
 
 ## Manual Install
