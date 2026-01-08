@@ -1,0 +1,31 @@
+# Clicker
+
+Auto-clicker that clicks until you press Ctrl+C.
+
+## Quick Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ljhastr/clicker/main/install.sh | bash
+```
+
+## Manual Install
+
+```bash
+git clone https://github.com/ljhastr/clicker.git ~/Projects/clicker
+cd ~/Projects/clicker
+python3 -m venv venv
+source venv/bin/activate
+pip install pyautogui
+mkdir -p ~/bin
+ln -sf ~/Projects/clicker/clicker.py ~/bin/clicker
+echo 'export PATH="$HOME/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+## Usage
+
+```bash
+clicker
+```
+
+Press **Ctrl+C** to stop. Move mouse to top-left corner as emergency stop.
